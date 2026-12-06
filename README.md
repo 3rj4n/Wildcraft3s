@@ -1,6 +1,6 @@
 # WildCraft 3D Studio & MCP
 
-A browser-based **Three.js 3D Animation Studio** and **Model Context Protocol (MCP) Server** featuring **436 reusable procedural 3D assets**, **21 world presets**, keyframe timeline animation, WebM video rendering, and real-time AI directing with Claude.
+A browser-based **Three.js 3D Animation Studio** and **Model Context Protocol (MCP) Server** featuring **856 reusable procedural 3D assets**, **21 world presets**, keyframe timeline animation, WebM video rendering, and real-time AI directing with Claude.
 
 ![WildCraft 3D Studio Screenshot](docs/screenshot.jpg)
 
@@ -20,17 +20,17 @@ A browser-based **Three.js 3D Animation Studio** and **Model Context Protocol (M
 
 ---
 
-## 3D Asset Library (436 Reusable Assets)
+## 3D Asset Library (856 Reusable Assets)
 
 Every asset is 100% procedural (zero external asset 404s) and fully reusable—spawn unlimited independent copies, customize colors, resize, animate, or import your own `.glb`, `.gltf`, and `.obj` files.
 
 | Category | Count | Highlights |
 | :--- | :---: | :--- |
+| **Props & 3D Shapes** | 248 | Kitchen counters, appliances & food (`prop_kitchen_island`, `prop_espresso`, `prop_layer_cake`), home decor & bathroom/bedroom sets, office tech (`prop_laptop`, `prop_arcade_cabinet`), school & instruments (`prop_grand_piano`, `prop_microscope`), street/store kiosks, sports & camping gear, plus **42 beveled/polyhedral 3D shapes** |
 | **Characters** | 246 | Articulated humans (`teacher`, `explorer`, `superhero`, `astronaut`, `knight`, `wizard`, `ninja`), **225+ Roblox-style (`blox_*`) & Minecraft-style (`voxel_*`) avatars**, plus custom heroes (`blox_alex`, `blox_luna`, `blox_bolt`, `blox_the_admin`, `voxel_hoodie_hero`) |
+| **Animals** | 238 | **238 articulated zoological species**: Wild Cats & Canines (`cheetah`, `snow_leopard`, `husky`), Bears & Woodland (`polar_bear`, `panda`, `red_panda`, `otter`), Exotic & Primates (`gorilla`, `orangutan`, `kangaroo`, `capybara`), Safari & Farm Hooved (`hippo`, `rhino`, `moose`, `camel`), Birds & Raptors (`flamingo`, `peacock`, `toucan`), Ocean & Marine (`dolphin`, `orca`, `hammerhead_shark`, `octopus`), Reptiles, Frogs & Bugs (`chameleon`, `axolotl`, `cobra`, `scorpion`) |
 | **Nature & Landscapes** | 45 | Trees (`oak_tree`, `sakura_tree`, `willow_tree`, `maple_tree`, `bamboo_grove`), rivers/ponds/waterfalls, Red Rock Mesa, Coral Beach Cove, Crystal Cavern, Glacier Lake, Floating Sky Island, Molten Lava Caldera, Roblox & Voxel terrain chunks |
-| **Props & 3D Shapes** | 38 | Tables, chairs, sofas, beds, bookshelves, standing & round mirrors, lamps, clocks, whiteboards, lockers, appliances, and 12 3D geometric shapes (`shape_cube`, `shape_sphere`, `shape_pyramid`, `shape_star`, `shape_diamond`, `shape_heart`, etc.) |
 | **Buildings & Interiors** | 35 | Glass skyscrapers, malls, hospitals, hotels, villas, cottages, **8 open-stage cutaway building interiors** (Living Room, Kitchen, Bedroom, Classroom, Office, Cafe, Hospital Clinic, Tech Lab), Roblox Obby & Voxel Castle |
-| **Animals** | 28 | Lion, tiger, elephant, giraffe, zebra, bear, wolf, fox, deer, dog, cat, penguin, eagle, parrot, crocodile, fish, butterfly |
 | **RPG Gaming Gear** | 17 | Broadswords, katana, glowing pixel sword, battleaxe, warhammer, elven bow, wizard staff, shields, blasters/rifles, potions, treasure chest, warp portal |
 | **Vehicles** | 10 | Supercar, Electric SUV, Cyber Pickup, Sport Motorcycle, Cruiser Bike, Scooter, Adventure Voxel Truck, Car, Truck, Bicycle |
 | **Space & Universe** | 9 | Orbiting Solar System, Earth, Saturn, Mars, Jupiter, Neptune, Spiral Galaxy, Black Hole, Space Rocket |
@@ -100,7 +100,7 @@ WildCraft runs a **Model Context Protocol (MCP)** JSON-RPC 2.0 endpoint at:
 ```
 
 ### Available MCP Tools
-- `list_threejs_assets` — Browse or search all 436 assets by category (`animals`, `characters`, `dinosaurs`, `nature`, `buildings`, `props`, `vehicles`, `space`, `gaming`)
+- `list_threejs_assets` — Browse or search all 856 assets by category (`animals`, `characters`, `dinosaurs`, `nature`, `buildings`, `props`, `vehicles`, `space`, `gaming`)
 - `get_asset_schema` — Inspect part counts, default colors, and supported animation presets
 - `generate_environment` — Load any of the 21 world presets
 - `spawn_asset_in_scene` — Place any character, prop, building, or vehicle in the live 3D viewport
@@ -118,3 +118,10 @@ WildCraft runs a **Model Context Protocol (MCP)** JSON-RPC 2.0 endpoint at:
 1. **Add Assets:** Click or drag any item from the left **3D Asset Library** sidebar directly onto the 3D viewport floor.
 2. **Transform & Recolor:** Click an object in the viewport (or Scene Outliner) to move, rotate, scale (`W` / `E` / `R` or toolbar gizmos), switch animations, or pick custom colors in the right **Inspector** panel.
 3. **Animate & Film:** Scrub the bottom **Timeline Editor**, add object or camera keyframes, toggle **Cinema Mode**, and click **Render WebM** to export your animated 3D video.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+

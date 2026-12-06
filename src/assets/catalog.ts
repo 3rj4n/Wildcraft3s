@@ -1,5 +1,7 @@
 import { AnimationPreset, AssetDefinition } from '../types/studio';
+import { EXTRA_ANIMAL_CATALOG_ENTRIES } from './animals/animalRoster';
 import { BLOCKY_CATALOG_ENTRIES } from './characters/blockyRoster';
+import { EXTRA_PROP_CATALOG_ENTRIES } from './props/morePropsRoster';
 
 const QUADRUPED_ANIMS: AnimationPreset[] = [
   'idle',
@@ -400,6 +402,7 @@ export const ASSET_CATALOG: AssetDefinition[] = [
     defaultScale: 0.7,
     partsCount: 8,
   },
+  ...EXTRA_ANIMAL_CATALOG_ENTRIES,
 
   // ======================== HUMAN CHARACTERS (10) ========================
   {
@@ -2913,6 +2916,7 @@ export const ASSET_CATALOG: AssetDefinition[] = [
     defaultScale: 1,
     partsCount: 1,
   },
+  ...EXTRA_PROP_CATALOG_ENTRIES,
 ];
 
 export function getAssetDefinition(assetId: string): AssetDefinition | undefined {

@@ -36,6 +36,7 @@ import {
   createSnake,
   createTurtle,
 } from './animals/birdsAndReptiles';
+import { EXTRA_ANIMAL_BUILDERS } from './animals/animalZooBuilder';
 import {
   createAnkylosaurus,
   createBrachiosaurus,
@@ -241,6 +242,7 @@ import {
   createShapeStar,
   createShapeTorus,
 } from './props/propsBuilder';
+import { EXTRA_PROP_BUILDERS } from './props/morePropsBuilder';
 
 const BUILDERS: Record<string, () => THREE.Group> = {
   // Animals
@@ -272,6 +274,7 @@ const BUILDERS: Record<string, () => THREE.Group> = {
   snake: createSnake,
   fish: createFish,
   butterfly: createButterfly,
+  ...EXTRA_ANIMAL_BUILDERS,
 
   // Characters
   male: () => createHumanCharacter('male'),
@@ -481,6 +484,7 @@ const BUILDERS: Record<string, () => THREE.Group> = {
   shape_star: createShapeStar,
   shape_diamond: createShapeDiamond,
   shape_heart: createShapeHeart,
+  ...EXTRA_PROP_BUILDERS,
 };
 
 export function buildProceduralAsset(assetId: string): THREE.Group {
