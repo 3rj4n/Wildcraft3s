@@ -1,0 +1,6 @@
+{
+  "name": "WildCraft 3D Studio & MCP",
+  "description": "Browser-based Three.js 3D Asset Library, Procedural Animation Engine, Timeline Editor, and MCP Asset Server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
